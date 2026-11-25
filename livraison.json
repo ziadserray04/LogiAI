@@ -1,0 +1,9 @@
+﻿{
+    "distance_km": 120,
+    "poids_kg": 850,
+    "heure_depart": 8,
+    "pluie_mm": 5,
+    "trafic_index": 7,
+    "nb_arrets": 3,
+    "type_vehicule": "camion"
+}

@@ -1,12 +1,13 @@
-﻿FROM python:3.11-slim
+FROM python:3.11-slim
 
 WORKDIR /app
 
-COPY requirements.txt ./
+COPY pyproject.toml /tmp/build/
+COPY logiai/ /tmp/build/logiai/
 
-RUN pip install --no-cache-dir -r requirements.txt
+RUN pip install --no-cache-dir "/tmp/build[api]" \
+    && rm -rf /tmp/build
 
-COPY logiai/ ./logiai/
 COPY models/ ./models/
 
 ENV LOGIAI_HOME=/app

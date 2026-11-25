@@ -19,3 +19,8 @@ data/*.csv
 # OS
 .DS_Store
 Thumbs.db
+
+# Environnements et fichiers de package générés
+.venv_test/
+*.egg-info/
+build/
